@@ -261,6 +261,9 @@ count   0
 Make the deployment script executable.
 
 ```bash
+cd 
+git clone https://github.com/atulkamble/lambda-visitor-counter.git
+cd lambda-visitor-counter/
 chmod +x lambda.sh
 ```
 
